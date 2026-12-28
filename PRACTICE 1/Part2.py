@@ -1,7 +1,8 @@
+#  Question 1. Ask for a word and print its length, its first letter and its last letter.
 
 count_for_o = wrd3.count("o")
 count_for_O = wrd3.count("O")
-count_for_U = wrd3.count("U")# # Question 1. Ask for a word and print its length, its first letter and its last letter.
+count_for_U = wrd3.count("U")
 
 wrd = str(input("Enter your word ==> "))
 
