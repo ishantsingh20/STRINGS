@@ -1,35 +1,33 @@
-# Question 1.  Ask for the user's name and age, then print a message such as "Hi Sam, you will be 17  next year "
-
-name = str(input("Enter your name ==>  ",))
-age = int(input("Enter your age ==>  ",))
+ name = str(input("Enter your name ==>  ",))
+ age = int(input("Enter your age ==>  ",))
 
 print("Hi",name,"you will turn",age+1,"next year.")
 
-# Question 2. Take two numbers from the user and print their sum, difference, product and quotient
+ # Question 2.
 
-no1 = int(input("Enter your 1st no. ==>  ",))
-no2 = int(input("Enter your 2nd no. ==>  ",))
+ no1 = int(input("Enter your 1st no. ==>  ",))
+ no2 = int(input("Enter your 2nd no. ==>  ",))
 
 print("The sum is -->", no1+no2, "\nThe difference is -->", no1-no2 ,"\nThe product is -->", no1*no2, "\nThe quotient is -->",no1/no2)
 
-# Question 3. Ask for a number and print whether it is even or odd.
+ # Question 3.
 
-a = int(input("Enter your no ==> "))
+ a = int(input("Enter your no ==> "))
 
 if (a%2 == 0):
    print("The given number is even")
 else:
     print("The given number is odd")
 
-# Question 4. Print the numbers from 1 to 50, but only the ones divisible by 3.
+# # Question 4.
 
-print(3*1,3*2,3*3,3*4,3*5,3*6,3*7,3*8,3*9,3*10,3*11,3*12,3*13,3*14,3*15,3*16,)
+ print(3*1,3*2,3*3,3*4,3*5,3*6,3*7,3*8,3*9,3*10,3*11,3*12,3*13,3*14,3*15,3*16,)
 
-# Question 5. Print the multiplication table (1 to 10) for any number the user enters.
+ # Question 5. 
 
-a = int(input("Enter your 1st no ==> "))
-b = int(input("Enter your 2nd no ==> "))
-c = int(input("Enter your 3rd no ==> "))
+ a = int(input("Enter your 1st no ==> "))
+ b = int(input("Enter your 2nd no ==> "))
+ c = int(input("Enter your 3rd no ==> "))
 
 if (a>b) and (a>c):
     print("The number",a,"is greater" )
@@ -40,7 +38,7 @@ elif (b>a) and (b>c):
 elif (c>a) and (c>b):
     print("The number",c,"is greater" )
 
-# Question no 6. Print the multiplication table (1 to 10) for any number the user enters.
+# Question no 6.
 
 a = int(input("Enter your number ==> "))
 
@@ -76,7 +74,6 @@ elif (a==10):
 
 else:
     print("The number should be from 1 to 10")
-
 
 
 
