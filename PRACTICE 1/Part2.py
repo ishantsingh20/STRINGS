@@ -45,8 +45,8 @@ print(capitalized_1[0],".",capitalized_2[0])
 # Question 5. Replace every space in a sentence with a dash
 
 str_1 = str(input("Enter your word ==> "))
-replace = str_1.replace("","-")
+replace = str_1.replace(" ","-")
 print(replace)
 
-# Question 6. Count how many times each letter appears in a word and print the results
+# # Question 6. Count how many times each letter appears in a word and print the results
 
